@@ -1,0 +1,2 @@
+X=2000 k=3 M=41 windows=199800 suf1=1862 suf2=23316 total_s=8.00361
+bestwindow 560 840 1680

@@ -1,0 +1,9 @@
+{"X": 2000, "k": 2, "output": "X=2000 k=2 M=77 windows=25314 suf1=1998 total_s=7.1981\nbestwindow 924 1848"}
+{"X": 2000, "k": 3, "output": "X=2000 k=3 M=41 windows=199800 suf1=1862 suf2=23316 total_s=8.00361\nbestwindow 560 840 1680"}
+{"X": 2000, "k": 4, "output": "X=2000 k=4 M=37 windows=1224744 suf1=1785 suf2=21167 suf3=176484 total_s=22.9724\nbestwindow 420 560 840 1680"}
+{"X": 2000, "k": 5, "output": "X=2000 k=5 M=36 windows=6217028 suf1=1480 suf2=18948 suf3=155022 suf4=1048260 total_s=151.387\nbestwindow 336 420 560 840 1680"}
+{"X": 2000, "k": 6, "output": "X=2000 k=6 M=35 windows=26918924 suf1=1419 suf2=16838 suf3=135226 suf4=892985 suf5=5168768 total_s=376.11\nbestwindow 280 336 420 560 840 1680"}
+{"X": 1500, "k": 7, "output": "X=1500 k=7 M=30 windows=44035204 suf1=963 suf2=10080 suf3=71756 suf4=421656 suf5=2180247 suf6=10212623 total_s=599.978\nbestwindow 180 210 252 315 420 630 1260"}
+{"X": 2000, "k": 7, "output": "X=2000 k=7 M=34 windows=101210336 suf1=1305 suf2=14967 suf3=117194 suf4=756581 suf5=4275612 suf6=21750156 total_s=364.873\nbestwindow 240 280 336 420 560 840 1680"}
+{"X": 1000, "k": 8, "output": "X=1000 k=8 M=25 windows=32822284 suf1=549 suf2=4831 suf3=29693 suf4=148404 suf5=653405 suf6=2606441 suf7=9580711 total_s=36.8061\nbestwindow 105 120 140 168 210 280 420 840"}
+{"X": 1000, "k": 9, "output": "X=1000 k=9 M=24 windows=72886134 suf1=442 suf2=4114 suf3=24343 suf4=118348 suf5=504539 suf6=1952952 suf7=6974270 suf8=23241573 total_s=80.5821\nbestwindow 84 105 120 140 168 210 280 420 840"}
